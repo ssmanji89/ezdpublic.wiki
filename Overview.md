@@ -1,5 +1,3 @@
-# MSPToolshed: EZDeploy - Overview
-
 ## EZDeploy
 - A product offered by MSP Toolshed
 - Enables users to execute activities at-scale
