@@ -1,1 +1,1 @@
-Welcome to the ezdpublic wiki!
+## [Link](http://localhost)
